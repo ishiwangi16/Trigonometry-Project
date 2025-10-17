@@ -39,3 +39,5 @@ It visually explains how to calculate heights and distances using **angles of el
 1. Download or clone this repository:
    ```bash
    git clone https://github.com/ishiwangi16/Trigonometry-Project.git
+## Review
+![alt text](image.png)
